@@ -1,3 +1,5 @@
+## Definition
+
 Alarms are constructs that indicate that manual intervention is necessary to correct a malfunction in a system or initiate a protective shutdown of a system to prevent damage (for a much for through treatment of alarms considering reading [Hollifield and Habibi's 'Alarm Managment Handbook'](https://www.amazon.ca/Alarm-Management-Handbook-Bill-Hollifield/dp/0977896927)).
 
 The Framework provides the following alarm types:
