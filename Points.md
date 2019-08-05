@@ -1,4 +1,3 @@
-# Points
 ## Definition of a Point
 A point is a variable that relates to a real world value (e.g. the level of liquid in a tank, the state of a switch, RPM of a motor, line voltage, etc.). A point carries with it a bunch of additional information (trustworthiness of the value - quality, time that the value was last updated, if it's currently forced by a programmer, etc.) that useful for control of the system in addition to the actual value of the point.
 
