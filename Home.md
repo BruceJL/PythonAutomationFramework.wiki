@@ -9,7 +9,7 @@ The PythonAutomationFramework is a set of Python classes that aims to handle all
 
 To get a project running, you'll need to do the following:
 * Define a point list yaml file.
-* Build any control routines you need for the process.
+* [Build any control routines you need for the process.](https://github.com/BruceJL/PythonAutomationFramework/wiki/Building-a-Control-Routine)
 * Define logic yaml file.
 * Define a HMI yaml file.
 
